@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Glowing Orbs (Background) -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="90;130;90" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="230" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="230;180;230" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Data Flow Lines (Background) -->
+  <path d="M 0 265 Q 300 220 600 265 T 1200 245" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.25" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="3s" repeatCount="indefinite" />
+  </path>
+  <path d="M 0 55 Q 350 95 700 50 T 1200 75" fill="none" stroke="#c084fc" stroke-width="1.5" stroke-opacity="0.22" stroke-dasharray="6 10">
+    <animate attributeName="stroke-dashoffset" from="0" to="64" dur="4s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Floating Edge / Codec Pills (Background, positioned away from center text) -->
+  <g opacity="0.75">
+    <rect x="64" y="34" width="96" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="112" y="51" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#7dd3fc" text-anchor="middle">AVIF / WebP</text>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="4.5s" repeatCount="indefinite" />
+  </g>
+  <g opacity="0.75">
+    <rect x="1030" y="36" width="110" height="26" rx="13" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.45" />
+    <text x="1085" y="53" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#d8b4fe" text-anchor="middle">Edge CDN</text>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 5; 0 0" dur="5s" repeatCount="indefinite" />
+  </g>
+  <g opacity="0.75">
+    <rect x="74" y="256" width="126" height="26" rx="13" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.45" />
+    <text x="137" y="273" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#a5b4fc" text-anchor="middle">On-the-Fly Resize</text>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 4; 0 0" dur="5.5s" repeatCount="indefinite" />
+  </g>
+  <g opacity="0.75">
+    <rect x="995" y="256" width="140" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="1065" y="273" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#7dd3fc" text-anchor="middle">S3 + R2 Storage</text>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="4.8s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, high contrast) -->
+  <rect x="150" y="88" width="900" height="144" rx="16" fill="#0b1020" fill-opacity="0.78" stroke="#334155" stroke-opacity="0.6" />
+  <text x="600" y="148" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="40" font-weight="800" fill="url(#titleGrad)" text-anchor="middle" letter-spacing="-0.5">
+    Awesome Cloud Image Hosting &amp; Delivery
+  </text>
+  <text x="600" y="192" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">
+    Top Cloud Image Hosting, Real-Time Transformation &amp; Global CDN Delivery Ecosystem
+  </text>
+</svg>
